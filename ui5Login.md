@@ -1,4 +1,4 @@
-Enable to visit a launchpad locally or on a remote server and then navigate to the target mapping. The user/pass should be set to avoid a login browser popup. After loading, we store the connection cooky.
+Enable to visit a launchpad locally or on a remote server and then navigate to the target mapping. The user/pass should be set to avoid a login browser popup. After loading, we store the connection coocky.
 
 * *Target mapping* : should be set in the env variable (ui5.targetMapping)
 * *user* : by default see the env variable (ui5.auth.user), can be overwrite
