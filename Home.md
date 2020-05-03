@@ -45,3 +45,7 @@ Be sure that in your *package.json* in *devDependencies* you have:
 ## Commands
 * [ui5Login](https://github.com/jberthe/cypress-sapui5/wiki/ui5Login)
 * [ui5BasicAuth](https://github.com/jberthe/cypress-sapui5/wiki/ui5BasicAuth)
+* [ui5WaitBusy](https://github.com/jberthe/cypress-sapui5/wiki/ui5WaitBusy)
+* [ui5SelectTableLine](https://github.com/jberthe/cypress-sapui5/wiki/ui5SelectTableLine)
+* [ui5SelectComboBoxKey](https://github.com/jberthe/cypress-sapui5/wiki/ui5SelectComboBoxKey)
+* [ui5ForEachItems](https://github.com/jberthe/cypress-sapui5/wiki/ui5ForEachItems)
