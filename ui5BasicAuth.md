@@ -4,7 +4,7 @@ Is used to store the connection coockie which is clear after navigation.
 * *pass* : by default see the env variable (ui5.auth.pass), can be overwrite
 * *serviceURL* : by default see the env variable (ui5.serviceURL), can be overwrite 
 
-The cooky is build like this *SAP_SESSIONID_<SID>_<CLIENT>* the both are stored in the env variable : *ui5.sap_sid* and *ui5.sap_client*.
+The cooky is build like this *SAP_SESSIONID_\<SID\>_\<CLIENT\>* the both are stored in the env variable : *ui5.sap_sid* and *ui5.sap_client*.
 
 ## Example
 ```js
