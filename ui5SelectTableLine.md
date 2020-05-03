@@ -9,7 +9,7 @@ In responsive table, if the mode is *SingleSelect*, then we can select a line co
 ```js
 describe('Delete package', () => {
       it('Select package to delete', () => {
-            cy.selectUI5FETableLine('idMyTable, 'Package name')
+            cy.ui5SelectTableLine('idMyTable, 'Package name')
       })
 })
 ```
