@@ -44,3 +44,4 @@ Be sure that in your *package.json* in *devDependencies* you have:
 ```
 ## Commands
 * [ui5Login](https://github.com/jberthe/cypress-sapui5/wiki/ui5Login)
+* [ui5BasicAuth](https://github.com/jberthe/cypress-sapui5/wiki/ui5BasicAuth)
