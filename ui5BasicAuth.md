@@ -14,7 +14,7 @@ describe('Create a new Software component', () => {
     })
 
     beforeEach(() => {
-        cy.BasicAuth()
+        cy.ui5BasicAuth()
     })
     ...
 })
