@@ -10,7 +10,7 @@ The cooky is build like this *SAP_SESSIONID_\<SID\>_\<CLIENT\>* the both are sto
 ```js
 describe('Create a new Software component', () => {
     before(() => {
-        cy.login()
+        cy.ui5login()
     })
 
     beforeEach(() => {
