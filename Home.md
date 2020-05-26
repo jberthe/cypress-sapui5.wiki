@@ -28,6 +28,7 @@ Please fill free to participate and contribute to that project.
     }
 ```
 The *auth* section is not mandatory if you correctly configured the middleware proxy, [see this documentation](https://github.com/jberthe/cypress-sapui5/wiki/How-to-authenticate%3F)
+
 Add the import/require in the CypRess *support/index.js* file:
 
 ```js
